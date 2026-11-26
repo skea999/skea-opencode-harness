@@ -1,0 +1,15 @@
+{
+  "name": "skea-opencode-harness",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "lint": "echo 'Override in stack decision - see AGENTS.md#project-context'",
+    "typecheck": "echo 'Override in stack decision - see AGENTS.md#project-context'",
+    "test": "echo 'Override in stack decision - see AGENTS.md#project-context'",
+    "test:e2e": "echo 'Override in stack decision - see AGENTS.md#project-context'",
+    "test:static": "echo 'Override in stack decision - see AGENTS.md#project-context'",
+    "test:security": "echo 'Override in stack decision - see AGENTS.md#project-context'",
+    "build": "echo 'Override in stack decision - see AGENTS.md#project-context'"
+  },
+  "devDependencies": {}
+}
